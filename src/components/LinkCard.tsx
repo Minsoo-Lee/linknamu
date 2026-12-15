@@ -1,16 +1,22 @@
 type LinkCardProps = {
   title: string;
   url: string;
+  emoji?: string;
 };
 
-export default function LinkCard({ title, url }: LinkCardProps) {
+export default function LinkCard({ title, url, emoji }: LinkCardProps) {
   return (
     <a
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="block w-full rounded-2xl border-2 border-zinc-900 bg-white px-6 py-5 text-center text-lg font-medium text-zinc-900 transition hover:-translate-y-0.5 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:border-zinc-100 dark:bg-zinc-900 dark:text-zinc-50 dark:hover:bg-zinc-800"
+      className="flex w-full items-center justify-center rounded-2xl border border-white/70 bg-white/45 px-6 py-4 text-[15px] font-medium text-stone-800 shadow-[0_6px_24px_-12px_rgba(120,64,30,0.35)] backdrop-blur-md transition duration-200 ease-out hover:bg-white/65 hover:shadow-[0_10px_28px_-12px_rgba(120,64,30,0.45)] motion-safe:hover:-translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700"
     >
+      {emoji && (
+        <span aria-hidden="true" className="mr-2">
+          {emoji}
+        </span>
+      )}
       {title}
     </a>
   );

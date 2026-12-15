@@ -15,10 +15,10 @@ export default function ProfileHeader({ name, bio, imageSrc }: ProfileHeaderProp
         width={160}
         height={160}
         preload
-        className="h-32 w-32 rounded-full border-2 border-zinc-900 object-cover sm:h-40 sm:w-40 dark:border-zinc-100"
+        className="h-28 w-28 rounded-full object-cover ring-4 ring-white/80 shadow-[0_14px_32px_-12px_rgba(154,82,36,0.55)] sm:h-32 sm:w-32"
       />
-      <h1 className="mt-6 text-2xl font-semibold text-zinc-900 dark:text-zinc-50">{name}</h1>
-      <p className="mt-2 text-base text-zinc-600 dark:text-zinc-400">{bio}</p>
+      <h1 className="mt-6 text-2xl font-bold tracking-tight text-stone-900">{name}</h1>
+      <p className="mt-2 max-w-xs text-[15px] leading-relaxed text-stone-600">{bio}</p>
     </header>
   );
 }
